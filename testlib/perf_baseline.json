@@ -1,0 +1,116 @@
+{
+ "forest": {
+  "idle, no players": {
+   "label": "idle, no players",
+   "avg": 4.4,
+   "peak": 6
+  },
+  "idle, N player outside the biome": {
+   "label": "idle, 1 player outside the biome",
+   "avg": 7.4,
+   "peak": 9
+  },
+  "N player in the biome, looking at open sky (longest ray)": {
+   "label": "1 player in the biome, looking at open sky (longest ray)",
+   "avg": 34.4,
+   "peak": 36
+  },
+  "N player aiming at the base of a N-log poplar": {
+   "label": "1 player aiming at the base of a 13-log poplar",
+   "avg": 63.3,
+   "peak": 251
+  },
+  "N tree toppling": {
+   "label": "1 tree toppling",
+   "avg": 30.7,
+   "peak": 131
+  },
+  "N stumps waiting (nothing due)": {
+   "label": "10 stumps waiting (nothing due)",
+   "avg": 12.8,
+   "peak": 24
+  },
+  "N trees regrowing at once (demo), N ticks, N left": {
+   "label": "10 trees regrowing at once (demo), 240 ticks, 0 left",
+   "avg": 148.6,
+   "peak": 1747
+  }
+ },
+ "glum": {
+  "no Glums": {
+   "label": "no Glums",
+   "avg": 7.0,
+   "peak": 7
+  },
+  "N Glum, nobody within N (frozen)": {
+   "label": "1 Glum, nobody within 48 (frozen)",
+   "avg": 20.6,
+   "peak": 161
+  },
+  "idle, stage N": {
+   "label": "idle, stage 4",
+   "avg": 74.6,
+   "peak": 162
+  },
+  "happy loop, stage N": {
+   "label": "happy loop, stage 4",
+   "avg": 78.5,
+   "peak": 199
+  },
+  "hungry loop, stage N": {
+   "label": "hungry loop, stage 4",
+   "avg": 78.6,
+   "peak": 196
+  },
+  "sleeping loop, stage N": {
+   "label": "sleeping loop, stage 4",
+   "avg": 69.5,
+   "peak": 162
+  },
+  "idle while a player circles him (turning), stage N": {
+   "label": "idle while a player circles him (turning), stage 4",
+   "avg": 105.6,
+   "peak": 432
+  },
+  "eating (one meal, throw to swallow), stage N": {
+   "label": "eating (one meal, throw to swallow), stage 1",
+   "avg": 89.4,
+   "peak": 240
+  },
+  "rejecting an item, stage N": {
+   "label": "rejecting an item, stage 1",
+   "avg": 95.5,
+   "peak": 211
+  },
+  "stage-up N -> N": {
+   "label": "stage-up 3 -> 4",
+   "avg": 82.8,
+   "peak": 358
+  },
+  "stage-down N -> N": {
+   "label": "stage-down 4 -> 3",
+   "avg": 85.5,
+   "peak": 338
+  },
+  "N Glums animating at once, idle, stage N": {
+   "label": "5 Glums animating at once, idle, stage 4",
+   "avg": 182.7,
+   "peak": 354
+  },
+  "N Glums animating at once, happy, stage N": {
+   "label": "5 Glums animating at once, happy, stage 4",
+   "avg": 203.5,
+   "peak": 495
+  },
+  "N Glums eating at once, stage N": {
+   "label": "5 Glums eating at once, stage 4",
+   "avg": 258.1,
+   "peak": 549
+  },
+  "N stage-ups at once (worst case), stage N": {
+   "label": "5 stage-ups at once (worst case), stage 4",
+   "avg": 239.4,
+   "peak": 1623
+  }
+ }
+}

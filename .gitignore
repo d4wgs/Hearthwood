@@ -1,0 +1,26 @@
+# Generated output: the Python generators are the source of truth, any build recreates these.
+build/
+*.zip
+
+# Preview renders and install backups
+previews/
+combined/backup/
+
+# Leftovers from game launches, Python and Java
+logs/
+config/
+__pycache__/
+*.pyc
+*.class
+
+# Local-only Claude settings
+.claude/settings.local.json
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Private notes: kept on this computer, not published
+PLAN.md
+docs/SOCIAL_MEDIA_BRIEF.md

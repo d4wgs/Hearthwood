@@ -1,0 +1,17 @@
+# Keeps generated and bulky files out of code searches (ripgrep reads this file).
+# It only affects searching: every file can still be opened by its path, and
+# builds, tests and the game are not affected.
+
+# generated output of the pack generators (forest/build/, glum/build/, hearth/build/)
+build/
+
+# preview renders
+previews/
+
+# install backups
+combined/backup/
+
+# leftovers from game launches and Python
+logs/
+config/
+__pycache__/
